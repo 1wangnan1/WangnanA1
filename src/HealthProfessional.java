@@ -3,7 +3,14 @@ public class HealthProfessional {
     private String Name;
     private int Age;
 
+    //default constructor
     public HealthProfessional() {
-        super();
+    }
+
+    //initialises all the instance variables
+    public HealthProfessional(int ID, String name, int age) {
+        this.ID = ID;
+        Name = name;
+        Age = age;
     }
 }
