@@ -13,4 +13,34 @@ public class HealthProfessional {
         Name = name;
         Age = age;
     }
+
+    public void printVariables(){
+        System.out.println("ID: " + ID);
+        System.out.println("Name: " + Name);
+        System.out.println("Age: " + Age);
+    }
+
+    public int getID() {
+        return ID;
+    }
+
+    public void setID(int ID) {
+        this.ID = ID;
+    }
+
+    public String getName() {
+        return Name;
+    }
+
+    public void setName(String name) {
+        Name = name;
+    }
+
+    public int getAge() {
+        return Age;
+    }
+
+    public void setAge(int age) {
+        Age = age;
+    }
 }
