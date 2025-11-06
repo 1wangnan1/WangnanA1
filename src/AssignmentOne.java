@@ -5,5 +5,8 @@ public class AssignmentOne {
 
         HealthProfessional hp2 = new HealthProfessional(123,"456",78);
         hp2.printVariables();
+
+        GeneralPractitioner gp = new GeneralPractitioner();
+        gp.printDetails();
     }
 }
