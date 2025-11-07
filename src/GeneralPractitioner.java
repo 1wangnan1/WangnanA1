@@ -19,4 +19,12 @@ public class GeneralPractitioner extends HealthProfessional {
         System.out.println("Specialization: " + specialization);
         System.out.println();
     }
+
+    public String getSpecialization() {
+        return specialization;
+    }
+
+    public void setSpecialization(String specialization) {
+        this.specialization = specialization;
+    }
 }
